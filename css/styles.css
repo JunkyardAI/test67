@@ -1,0 +1,58 @@
+/* Cloudstax Export Styles */
+
+/* Widget Styles */
+.widget-instance {
+    background: rgba(31, 41, 55, 0.5);
+    backdrop-filter: blur(8px);
+    border-radius: 0.75rem;
+    border: 1px solid rgba(75, 85, 99, 0.5);
+    padding: 1rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.widget-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid rgba(75, 85, 99, 0.5);
+}
+
+.widget-content {
+    color: #fff;
+}
+
+.widget-placeholder {
+    padding: 2rem;
+    text-align: center;
+    color: rgba(255,255,255,0.5);
+}
+
+/* Utility Classes */
+.truncate {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .widget-instance {
+        position: relative !important;
+        left: auto !important;
+        top: auto !important;
+        margin: 1rem;
+        width: calc(100% - 2rem) !important;
+    }
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.widget-instance {
+    animation: fadeIn 0.3s ease-out;
+}

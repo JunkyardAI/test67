@@ -1,0 +1,14 @@
+{
+  "name": "my-cloudstax-site",
+  "version": "1.0.0",
+  "description": "My Cloudstax Site",
+  "scripts": {
+    "start": "npx serve",
+    "dev": "npx serve"
+  },
+  "keywords": [
+    "cloudstax",
+    "website"
+  ],
+  "license": "MIT"
+}
